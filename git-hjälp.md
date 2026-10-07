@@ -22,7 +22,7 @@ git switch main
 <br>
 git pull origin main
 <br>
-git merge your-branch-name
+git merge branchnamn
 <br>
 git push origin main
 <br>
@@ -35,5 +35,5 @@ git pull<br>
 git switch branchnamn<br>
 git fetch origin<br>
 git merge origin/main<br>
-git push origin branch<br>
+git push origin branchnamn<br>
 
