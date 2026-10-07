@@ -16,7 +16,7 @@ git push -u origin main
 <br>
 <br>
 
-## Uppdatera main
+## Uppdatera main från din branch
 
 git switch main
 <br>
@@ -27,7 +27,7 @@ git merge your-branch-name
 git push origin main
 <br>
 
-## Uppdatera din branch
+## Uppdatera din branch från main
 
 
 git switch main<br>
