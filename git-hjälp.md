@@ -10,7 +10,7 @@ git commit -m "first commit"
 <br>
 git branch -M main
 <br>
-git remote add origin git@github.com:ricekl/labbmiljo.git
+git remote add origin git@github.com:USERNAME/REPO.git
 <br>
 git push -u origin main
 <br>
