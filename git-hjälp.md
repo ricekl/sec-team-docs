@@ -27,3 +27,13 @@ git merge your-branch-name
 git push origin main
 <br>
 
+## Uppdatera din branch
+
+
+git switch main<br>
+git pull<br>
+git switch branchnamn<br>
+git fetch origin<br>
+git merge origin/main<br>
+git push origin branch<br>
+
