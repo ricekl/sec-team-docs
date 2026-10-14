@@ -2,30 +2,28 @@
 
 ## Skapa repo
 
-git init
+git init<br>
+git add README.md<br>
+git commit -m "first commit"<br>
+git branch -M main<br>
+git remote add origin git@github.com:USERNAME/REPO.git<br>
+git push -u origin main<br>
 <br>
-git add README.md
-<br>
-git commit -m "first commit"
-<br>
-git branch -M main
-<br>
-git remote add origin git@github.com:USERNAME/REPO.git
-<br>
-git push -u origin main
-<br>
-<br>
+
+## Uppdatera eller lägg till en fil
+Uppdatera alltid din branch från main först innan du commitar
+
+git switch branchnamn<br>
+git add .<br>
+git commit -m "Commitmeddelande"<br>
+git push<br>
 
 ## Uppdatera main från din branch
 
-git switch main
-<br>
-git pull origin main
-<br>
-git merge branchnamn
-<br>
-git push origin main
-<br>
+git switch main<br>
+git pull origin main<br>
+git merge branchnamn<br>
+git push origin main<br>
 
 ## Uppdatera din branch från main
 
