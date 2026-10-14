@@ -1,6 +1,9 @@
 # Linux Server dokumentation
 
+## Installation
+
 Vi installerar Ubuntu Server 26.04
+
 Språk: Engelska<br>
 Tangentbord: Svenska<br>
 Base: Ubuntu default (inte Minimal)<br>
@@ -16,4 +19,11 @@ Användare: william<br>
 Ingen Ubuntu Pro<br>
 Install OpenSSH Server<br>
 Ingen Snap paket<br>
+<br>
+Efter installeringen uppdaterar man servern (sudo apt update && sudo apt upgrade)
 
+## Webbserver
+
+Installerar nginx (sudo apt install nginx)<br>
+Skapar en enkel test-hemsida<br>
+Startar nginx (sudo systemctl start nginx)<br>
