@@ -27,3 +27,9 @@ Efter installeringen uppdaterar man servern (sudo apt update && sudo apt upgrade
 Installerar nginx (sudo apt install nginx)<br>
 Skapar en enkel test-hemsida<br>
 Startar nginx (sudo systemctl start nginx)<br>
+
+## Fildelning
+
+Skapar mappar för varje avdelning<br>
+Skapar grupper för varje avdelning<br>
+tildelar alla mappar respektive avdelning<br>
