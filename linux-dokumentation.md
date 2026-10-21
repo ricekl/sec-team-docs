@@ -33,3 +33,8 @@ Startar nginx (sudo systemctl start nginx)<br>
 Skapar mappar för varje avdelning<br>
 Skapar grupper för varje avdelning<br>
 tildelar alla mappar respektive avdelning<br>
+En samba server sattes med rättigheter så att bara grupperna kan komma åt sin egna map<br>
+
+![sambaconfig](/bilder/Skärmbild%20samba%20config.png)
+
+![lsldata](/bilder/Skärmbild%20ls%20l%20data.png)
