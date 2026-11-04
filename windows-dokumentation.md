@@ -14,3 +14,8 @@ Account lockout duration satt till 10 minuter <br>
 Account lockoud threshold satt till 10 gånger innan det låser sig <br>
 Allow Administrator account lockout enabled <br>
 Reset account lockout counter after satt till 10 minuter <br>
+
+## Fildelning
+Lagt till fildelning och behörigheter för varje avdelning (Ekonomi, IT, Lager, Ledning)<br>
+tilldelar mapparna till respketiva avdelning <br>
+Satt rättigheter så grupperna kommer bara åt deras egna mappar <br>
