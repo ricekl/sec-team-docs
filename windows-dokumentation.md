@@ -19,7 +19,8 @@ Reset account lockout counter after satt till 10 minuter <br>
 Lagt till fildelning och behörigheter för varje avdelning (Ekonomi, IT, Lager, Ledning)<br>
 tilldelar mapparna till respketiva avdelning <br>
 Satt rättigheter så grupperna kommer bara åt deras egna mappar <br>
-## Windows server
+
+## Windows Server Backup
 Installerar Windows Server backup.<br>
 Öppnar Windows Server backup och väljer "Backup once".<br>
 Väljer "Custom" för att själv bestämma vilka mappar som ska säkerhetskopieras.<br>
