@@ -38,4 +38,6 @@ En samba server sattes med rättigheter så att bara grupperna kan komma åt sin
 ![sambaconfig](/bilder/Skärmbild%20samba%20config.png)
 
 ![lsldata](/bilder/Skärmbild%20ls%20l%20data.png)
+
+
 Ny folder för att kunna förvara backups <br>
