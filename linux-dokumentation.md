@@ -41,3 +41,12 @@ En samba server sattes med rättigheter så att bara grupperna kan komma åt sin
 
 
 Ny folder för att kunna förvara backups <br>
+## Härdening
+## brandvägg regler
+sudo allow default deny incoming <br>
+sudp allow default allow incoming <br>
+sudo ufw allow 22/tcp <br>
+sudo ufw allow 80/tcp <br>
+sudo ufw allow 443/tcp <br>
+sudo ufw allow 445/tcp <br>
+sudo ufw enable <br>
