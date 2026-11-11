@@ -19,3 +19,19 @@ Reset account lockout counter after satt till 10 minuter <br>
 Lagt till fildelning och behörigheter för varje avdelning (Ekonomi, IT, Lager, Ledning)<br>
 tilldelar mapparna till respketiva avdelning <br>
 Satt rättigheter så grupperna kommer bara åt deras egna mappar <br>
+## Windows server
+Installerar Windows Server backup.<br>
+Öppnar Windows Server backup och väljer "Backup once".<br>
+Väljer "Custom" för att själv bestämma vilka mappar som ska säkerhetskopieras.<br>
+Väljer "Remote shared folder" eftersom backupen ska lagras på Ubuntu-servern via samba.<br>
+Skapar en separat mapp på Ubuntu-servern för att lagra säkerhetskopiorna.<br>
+Väljer den nya Samba mappen som destination för backupen.
+
+## Återställning
+Öppnar Windows server backup och väljer "Recover".<br>
+Väljer "A backup stored on another location" och sen "Remote shared folder".<br>
+Anger sökvägen till backupmappen på samba-servern.<br>
+Klickar på "Next" under "Date and type".<br>
+Under "Select Items to recover" väljer man vilka filer som ska återställas.<br>
+Under "Specify recover options" väljer man "Another location" och anger "C;".<br>
+Slutligen väljer man "create copies", "overwrite" eller "do not recover" beroende på filerna ska hanteras.<br>
