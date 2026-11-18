@@ -39,10 +39,11 @@ En samba server sattes med rättigheter så att bara grupperna kan komma åt sin
 
 ![lsldata](/bilder/Skärmbild%20ls%20l%20data.png)
 
+Lade till en till folder för att kunna förvara backups
 
-Ny folder för att kunna förvara backups <br>
 ## Härdening
-## brandvägg regler
+
+### Brandvägg regler
 sudo allow default deny incoming <br>
 sudp allow default allow incoming <br>
 sudo ufw allow 22/tcp <br>
