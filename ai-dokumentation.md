@@ -19,3 +19,14 @@ Vi använde ChatGPT som stöd för att konfiguera Samba på Ubuntu Server. Syfte
 
 Vi ville även kunna styra åtkomsten till delade mappar genom användare och grupper. AI användes till att ta fram en grundkonfiguration som vi sen kunde utgå ifrån och anpassa efter vår egen servermiljö.
 
+### Resultat och värde
+
+Med hjälp av ChatGPT fick vi snabbt fram en grundkonfiguration för Samba som vi kunde utgå ifrån och anpassa efter vår servermiljö.
+
+Vi uppskattar att vi sparade ungefär 10 minuter genom att använda AI istället för att ta fram konfigurationen själva
+
+### Begränsningar och lärdomar
+
+Vi upptäckte inga fel i AI:s svar denna gång. Konfigurationen gav oss en bättre utgångspunkt för arbetet med Samba.
+
+En lärdom är att AI kan vara ett effektivt hjälpmedel vid serverkonfiguration, men att vi fortfarande behöver kontrollera att AI:s svar passar vår egen miljö innan vi använder oss utav det.
