@@ -45,8 +45,8 @@ Lade till en till folder för att kunna förvara backups
 
 ### Brandvägg regler
 
-```sudo allow default deny incoming``` <br>
-```sudo allow default allow outgoing``` <br>
+```sudo ufw default deny incoming``` <br>
+```sudo ufw default allow outgoing``` <br>
 ```sudo ufw allow 22/tcp``` <br>
 ```sudo ufw allow 80/tcp``` <br>
 ```sudo ufw allow 443/tcp``` <br>
