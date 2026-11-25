@@ -60,6 +60,8 @@ Skapar SSH-nycklar för att få mer säkra anslutningar:
 ```ssh-keygen -t rsa```<br>
 ```ssh-copy-id <username>@<host>```<br>
 
-Regler för /etc/ssh/sshd_config:
+Regler för /etc/ssh/sshd_config (sätt endast **PasswordAuthentication no** efter att man har satt upp och testat SSH-nycklar):
 
-
+PermitRootLogin no<br>
+PasswordAuthentication no<br>
+MaxAuthTries 3<br>
