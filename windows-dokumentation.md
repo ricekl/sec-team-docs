@@ -39,8 +39,8 @@ Slutligen väljer man "create copies", "overwrite" eller "do not recover" beroen
 
 ## Windows Sever Backukp (Scheduled)
 Öppnar Windows Server Backup och väljer "Backup schedule".<br>
-Väljer "Custom" för att själv bestämma vilka mappar som ska säkerhetskopieras.<br>
-Väljer hur ofta och vilken tid som serven ska görar en backup.<br>
+Väljer "Custom" för att själv bestämma vilka mappar som ska säkerhetskopieras. Vi valde en mindre testmapp för att spara på utrymme på ubuntuserverns VM.<br>
+Väljer hur ofta och vilken tid som serven ska görar en backup. Vi valde varje dag kl 10 eftersom det är då vi har workshop.<br>
 Väljer "Backup to a shared network folder". Notera att det säger att man bara kan ha en backup lagrad, en ny backup raderar den gamla.<br>
-Fyller i användarnamn och lösenord till den som schemalagde backupen. Observera att användarnamnet måste vara administrator eller backup operator **och** finnas som användare på ubuntu servern med rätt rättigheter.
-
+Fyller i nätverksaddressen till ubuntuservern och vart backupen ska förvaras. Vi skrev ```\\192.168.50.123\myshare>\backupScheduled```. <br>
+Fyller i användarnamn och lösenord till den som schemalagde backupen. Observera att användarnamnet måste vara administrator eller backup operator **och** finnas som användare på ubuntu servern med rätt rättigheter.<br>
