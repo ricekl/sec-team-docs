@@ -34,5 +34,13 @@ Väljer "A backup stored on another location" och sen "Remote shared folder".<br
 Anger sökvägen till backupmappen på samba-servern.<br>
 Klickar på "Next" under "Date and type".<br>
 Under "Select Items to recover" väljer man vilka filer som ska återställas.<br>
-Under "Specify recover options" väljer man "Another location" och anger "C;".<br>
+Under "Specify recover options" väljer man "Another location" och anger "C:".<br>
 Slutligen väljer man "create copies", "overwrite" eller "do not recover" beroende på filerna ska hanteras.<br>
+
+## Windows Sever Backukp (Scheduled)
+Öppnar Windows Server Backup och väljer "Backup schedule".<br>
+Väljer "Custom" för att själv bestämma vilka mappar som ska säkerhetskopieras.<br>
+Väljer hur ofta och vilken tid som serven ska görar en backup.<br>
+Väljer "Backup to a shared network folder". Notera att det säger att man bara kan ha en backup lagrad, en ny backup raderar den gamla.<br>
+Fyller i användarnamn och lösenord till den som schemalagde backupen. Observera att användarnamnet måste vara administrator eller backup operator **och** finnas som användare på ubuntu servern med rätt rättigheter.
+
