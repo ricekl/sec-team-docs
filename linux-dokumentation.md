@@ -45,9 +45,20 @@ Lade till en till folder för att kunna förvara backups
 
 ### Brandvägg regler
 sudo allow default deny incoming <br>
-sudp allow default allow incoming <br>
+sudo allow default allow outgoing <br>
 sudo ufw allow 22/tcp <br>
 sudo ufw allow 80/tcp <br>
 sudo ufw allow 443/tcp <br>
 sudo ufw allow 445/tcp <br>
 sudo ufw enable <br>
+
+### SSH
+
+Skapar SSH-nycklar för att få mer säkra anslutningar:
+
+ssh-keygen -t rsa<br>
+ssh-copy-id <username>@<host><br>
+
+Regler för /etc/ssh/sshd_config:
+
+
