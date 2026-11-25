@@ -65,3 +65,20 @@ Regler för /etc/ssh/sshd_config (sätt endast **PasswordAuthentication no** eft
 PermitRootLogin no<br>
 PasswordAuthentication no<br>
 MaxAuthTries 3<br>
+
+### Inaktivera oanvända filsystemmoduler
+
+För att öka säkerheten så inaktiverar vi oanvända filsystem:
+
+Skapar/ändrar denna fil: ```sudo nano /etc/modprobe.d/disable-filesystems.conf```
+
+Lägger till detta i filen för att stänga av flera filsystem:
+
+blacklist cramfs<br>
+install cramfs /bin/false <br>
+blacklist freevxfs<br>
+install freevxfs /bin/false<br>
+blacklist hfs<br>
+install hfs /bin/false<br>
+blacklist hfsplus<br>
+install hfsplus /bin/false<br>
