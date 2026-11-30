@@ -15,7 +15,7 @@ Standard partitionering:<br>
 1G FAT 32 /boot/efi<br>
 29G ext4 /<br>
 Hostname: ubuntu-lejon<br>
-Användare: william<br>
+Användare: användrarnamn<br>
 Ingen Ubuntu Pro<br>
 Install OpenSSH Server<br>
 Ingen Snap paket<br>
