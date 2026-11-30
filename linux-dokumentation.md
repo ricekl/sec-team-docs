@@ -2,7 +2,7 @@
 
 ## Installation
 
-Vi installerar Ubuntu Server 26.04
+Vi installerar Ubuntu Server 26.04.1
 
 Språk: Engelska<br>
 Tangentbord: Svenska<br>
@@ -20,13 +20,21 @@ Ingen Ubuntu Pro<br>
 Install OpenSSH Server<br>
 Ingen Snap paket<br>
 <br>
-Efter installeringen uppdaterar man servern (sudo apt update && sudo apt upgrade)
+Efter installeringen uppdaterar man servern:<br>
+```sudo apt update && sudo apt upgrade```
 
 ## Webbserver
 
 Installerar nginx (sudo apt install nginx)<br>
-Skapar en enkel test-hemsida<br>
-Startar nginx (sudo systemctl start nginx)<br>
+Skapar en enkel test-hemsida:<br>
+<br>
+```sudo rm /var/www/html/index.nginx-debian.html```<br>
+```sudo nano /var/www/html/index.html```<br>
+Skriv in texten från hemsida.html<br>
+Spara med Ctrl+O<br>
+Stäng med Ctrl+X<br>
+<br>
+Startar nginx (sudo systemctl enable --now nginx)<br>
 
 ## Fildelning
 
