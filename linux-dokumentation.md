@@ -70,9 +70,9 @@ Skapar SSH-nycklar för att få mer säkra anslutningar:
 
 Regler för /etc/ssh/sshd_config (sätt endast **PasswordAuthentication no** efter att man har satt upp och testat SSH-nycklar):
 
-PermitRootLogin no<br>
-PasswordAuthentication no<br>
-MaxAuthTries 3<br>
+```PermitRootLogin no```<br>
+```PasswordAuthentication no```<br>
+```MaxAuthTries 3```<br>
 
 ### Inaktivera oanvända filsystemmoduler
 
@@ -82,11 +82,11 @@ Skapar/ändrar denna fil: ```sudo nano /etc/modprobe.d/disable-filesystems.conf`
 
 Lägger till detta i filen för att stänga av flera filsystem:
 
-blacklist cramfs<br>
-install cramfs /bin/false <br>
-blacklist freevxfs<br>
-install freevxfs /bin/false<br>
-blacklist hfs<br>
-install hfs /bin/false<br>
-blacklist hfsplus<br>
-install hfsplus /bin/false<br>
+```blacklist cramfs```<br>
+```install cramfs /bin/false``` <br>
+```blacklist freevxfs```<br>
+```install freevxfs  /bin/false```<br>
+```blacklist hfs```<br>
+```install hfs /bin/false```<br>
+```blacklist hfsplus```<br>
+```install hfsplus /bin/false```<br>
